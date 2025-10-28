@@ -1,0 +1,135 @@
+@import url('https://fonts.googlepis.com/css2?family=Lato&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+
+section h1{
+    margin-bottom: 35px;
+    animation: head-moved 3s ease infinite;
+    transition: all 1s ease;
+    font-weight: bold;
+    font-size: 35px;
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    height: 100vh;
+}
+
+.cards i{
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    color: rgb(0, 132, 255);
+}
+
+.cards .first-p{
+    margin: 10px 0;
+    padding: 3px 8px;
+    border-radius: 25px;
+    display: inline-block;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
+
+.cards h2{
+    font-size: 20px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.cards{
+    margin-left: 10px;
+    position: relative;
+    padding: 25px;
+    width: 300px;
+    background-color: rgba(231, 231, 231, 0.87);
+    height: 400px;
+    border-radius: 9px;
+    transition: all 0.5s ease;
+    margin-left: 15px;
+    /* display: flex;
+    flex-direction: column; */
+}
+
+.cards:hover {
+    transform: scale(1.05);
+    transition: all 0.5s ease;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2),0px 0px 10px rgba(0, 0, 0, 0.5) inset;
+}
+.cards:hover h1.head{
+    transform: translateY(-20px);
+    transition: all 0.5s ease;
+}
+
+section article{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    border-radius: 8px;
+}
+
+article img{
+    width: 100%;
+    height: 175px;
+    border-radius: 8px;
+}
+
+article .read{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: rgb(0, 132, 255);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+article .read:hover{
+    text-decoration: underline;
+}
+
+i:hover ~ .read{
+    text-decoration: underline;
+}
+
+@keyframes head-moved {
+    0%{
+        transform: translate(0 ,10px);
+    }
+    20%{
+        transform: translate(-10px ,0);
+    }
+    30%{
+        transform: translate(0 ,-10px);
+    }
+    40%{
+        transform: translate(-10px ,0);
+    }
+    50%{
+        transform: translate(0 ,-10px);
+    }
+    60%{
+        transform: translate(-10px ,0);
+    }
+    70%{
+        transform: translate(0 ,-10px);
+    }
+    80%{
+        transform: translate(-10px ,0);
+    }
+    90%{
+        transform: translate(0 ,10px);
+    }
+    100%{
+        transform: translate(0 ,0);
+    }
+}
